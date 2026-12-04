@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "avoid-ai-writing-russian",
+  "owner": {
+    "name": "Ilya Lubenets",
+    "email": "lubenets.ilya.igorevich@gmail.com",
+    "url": "https://github.com/ormeilu"
+  },
+  "plugins": [
+    {
+      "name": "avoid-ai-writing-russian",
+      "source": "./",
+      "description": "Аудит и правка русских текстов от ИИ-стиля; под-скилл antiplagiat для «Антиплагиата» (antiplagiat.ru) и «Думейта» (domate.ru).",
+      "category": "productivity",
+      "keywords": [
+        "russian",
+        "русский язык",
+        "writing",
+        "editing",
+        "style",
+        "ai-detection",
+        "ai-writing",
+        "humanize",
+        "antiplagiat",
+        "антиплагиат",
+        "domate",
+        "думейт",
+        "канцелярит",
+        "kantselyarit",
+        "calques",
+        "typography",
+        "academic",
+        "vak",
+        "claude-code",
+        "codex",
+        "agent-skills",
+        "python",
+        "uv"
+      ],
+      "version": "2.11.1",
+      "author": {
+        "name": "Ilya Lubenets",
+        "email": "lubenets.ilya.igorevich@gmail.com",
+        "url": "https://github.com/ormeilu"
+      },
+      "homepage": "https://github.com/ormeilu/avoid-ai-writing-russian",
+      "repository": "https://github.com/ormeilu/avoid-ai-writing-russian",
+      "license": "MIT",
+      "tags": ["russian", "writing", "antiplagiat", "domate", "academic"]
+    }
+  ],
+  "metadata": {
+    "description": "Русская адаптация avoid-ai-writing: чистка ИИ-стиля и подготовка к «Антиплагиату» (antiplagiat.ru) и «Думейту» (domate.ru).",
+    "version": "2.11.1"
+  }
+}
